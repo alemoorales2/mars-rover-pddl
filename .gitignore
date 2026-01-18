@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# OneDrive / sincronización
+~$*
+Thumbs.db
+
+# Archivos Python/Bytecode (por si hay scripts)
+__pycache__/
+*.py[cod]
+
+# Archivos de respaldo
+*~ 
+*.swp
