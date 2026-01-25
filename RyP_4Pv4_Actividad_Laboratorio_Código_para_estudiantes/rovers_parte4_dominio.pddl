@@ -1,4 +1,4 @@
-(define (domain Rover-battery)
+(define (domain Rover-battery4)
   (:requirements :typing :strips)
 
   (:types

@@ -1,5 +1,5 @@
 (define (problem roverprob_parte4)
-  (:domain Rover-battery)
+  (:domain Rover-battery4)
 
   (:objects
     general - lander
