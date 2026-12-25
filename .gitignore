@@ -1,18 +1,9 @@
-# macOS
 .DS_Store
-
-# Editor / IDE
 .vscode/
 .idea/
+.claude/
+*.soln
 
-# OneDrive / sincronización
-~$*
-Thumbs.db
-
-# Archivos Python/Bytecode (por si hay scripts)
-__pycache__/
-*.py[cod]
-
-# Archivos de respaldo
-*~ 
-*.swp
+# Course material
+*.docx
+*.xlsx
